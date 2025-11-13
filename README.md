@@ -1,5 +1,7 @@
 # Prototype4
 
+OBS: This is a group university project (members listed in Presentation_BE.pdf). "carpigiv" is my (Victor Bezas) university and GitLab username.
+
 
 ## Setup
 
